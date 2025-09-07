@@ -1,0 +1,19 @@
+{
+  "name": "nativox-audioseg",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@9.0.0",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"pnpm -C packages/server dev\" \"pnpm -C packages/client dev\"",
+    "build": "pnpm -C packages/client build && pnpm -C packages/server build",
+    "typecheck": "pnpm -C packages/server typecheck && pnpm -C packages/client typecheck",
+    "db:push": "pnpm -C packages/server db:push",
+    "seed": "pnpm -C packages/server dlx tsx src/db/seeds.ts"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.vite/
+pnpm-lock.yaml
+.env
+.DS_Store
+Thumbs.db
+uploads/
+packages/server/drizzle/
+__pycache__/
+*.pyc
+.venv/
+src-tauri/target/
+src-tauri/.cargo/
+src-tauri/gen/
